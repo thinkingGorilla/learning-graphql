@@ -1,0 +1,29 @@
+enum Genre {
+    DANCE
+    ROCK
+    BALLADE
+    JAZZ
+}
+
+type Music {
+    id: ID!
+    name: String
+    releaseDate: String
+    genre: Genre
+}
+
+# 입력 타입은 반드시 input
+# 출력 타입은 type, interface, union, enum 등을 사용
+input MusicRequest {
+    name: String
+    releaseDate: String
+    genre: Genre
+}
+
+type Query {
+    getMusicById(id: ID!): Music
+}
+
+type Mutation {
+    createMusic(request: MusicRequest): Music
+}

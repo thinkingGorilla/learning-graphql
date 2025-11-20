@@ -1,0 +1,13 @@
+mutation CreateMusicMutation($request: MusicRequest) {
+    createMusic(request: $request) {
+        id
+    }
+}
+
+# {
+#   "request": {
+#     "name": "Tomboy",
+#     "releaseDate": "2023",
+#     "genre": "ROCK"
+#   }
+# }
