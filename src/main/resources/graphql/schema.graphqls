@@ -1,3 +1,5 @@
+scalar ZonedDateTime
+
 enum Genre {
     DANCE
     ROCK

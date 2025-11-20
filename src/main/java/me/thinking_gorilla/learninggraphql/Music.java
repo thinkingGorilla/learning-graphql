@@ -5,6 +5,8 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.Id;
 import lombok.*;
 
+import java.time.ZonedDateTime;
+
 @NoArgsConstructor(access = AccessLevel.PROTECTED)
 @AllArgsConstructor(access = AccessLevel.PRIVATE)
 @Getter
@@ -15,7 +17,7 @@ public class Music {
     @Id
     @GeneratedValue
     private Long id;
-    private String name;
-    private String releaseDate;
+    // private String name;
+    private ZonedDateTime releaseDate;
     private Genre genre;
 }

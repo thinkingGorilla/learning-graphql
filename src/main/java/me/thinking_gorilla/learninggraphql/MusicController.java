@@ -26,7 +26,6 @@ public class MusicController {
     public Music music(@Argument Long id) {
         log.info("music query: {}", id);
         return musicService.getMusicById(id);
-
     }
 
     @MutationMapping

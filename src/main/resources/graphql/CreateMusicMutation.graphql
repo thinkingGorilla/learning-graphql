@@ -7,7 +7,7 @@ mutation CreateMusicMutation($request: MusicRequest) {
 # {
 #   "request": {
 #     "name": "Tomboy",
-#     "releaseDate": "2023",
+#     "releaseDate": "2022-03-24T14:30:00.209386+09:00",
 #     "genre": "ROCK"
 #   }
 # }
